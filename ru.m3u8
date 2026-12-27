@@ -1,4 +1,22 @@
 #EXTM3U
+#EXTINF:0,НТВ HD
+#EXTGRP:Основные HD
+http://cdn2.ntv.ru/ntv0_hd/playlist.m3u8
+#EXTINF:0,Мир HD
+#EXTGRP:Основные HD
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:0,Звезда HD
+#EXTGRP:Основные HD
+http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
+#EXTINF:0,Россия 1 HD
+#EXTGRP:Основные HD
+https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
+#EXTINF:0,Россия К HD
+#EXTGRP:Основные HD
+https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+#EXTINF:0,Россия 24 HD
+#EXTGRP:Основные HD
+https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
 #EXTINF:0,Первый
 #EXTGRP:Основные
 https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
